@@ -1,5 +1,7 @@
 # MoviesWithUITestingTemplate
 
+*Support du cursus « Concepteur Développeur d'Applications, spécialité iOS ». Code écrit par moi.*
+
 App iOS de films en SwiftUI, avec une suite de tests unitaires et de tests d'interface. C'est un projet de départ pour pratiquer les tests iOS.
 
 ## Fonctionnalités
